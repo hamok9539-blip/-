@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رسالة حب خاصة</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #4a0e0e;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(255, 75, 110, 0.2);
+            text-align: center;
+            width: 90%;
+            max-width: 500px;
+        }
+        h2 { color: #ff4b6e; }
+        input[type="text"] {
+            padding: 12px;
+            width: 80%;
+            border: 2px solid #ffb3c1;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            outline: none;
+            text-align: center;
+        }
+        button {
+            background: #ff4b6e;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        #messageContent {
+            display: none;
+            text-align: right;
+            line-height: 1.8;
+            max-height: 70vh;
+            overflow-y: auto;
+            padding: 15px;
+            border-top: 2px solid #fff0f3;
+        }
+        .heart { color: #ff4b6e; font-size: 50px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="loginBox">
+    <div class="heart">❤️</div>
+    <h2>رسالة سرية لكِ</h2>
+    <p>ادخلي تاريخ اليوم المميز (يوم/شهر/سنة)</p>
+    <input type="text" id="password" placeholder="9/2/2023">
+    <br>
+    <button onclick="checkPassword()">فتح الرسالة</button>
+</div>
+
+<div class="container" id="messageContent">
+    <div class="heart" style="font-size: 30px;">💖</div>
+    <h2 style="margin-bottom: 20px;">حبيبتي الغالية</h2>
+    <p>
+        حبيبتي الغالية، يا أجمل نعمة ربنا أنعم بيها عليّ، يا أغلى حد في حياتي، يمكن الكلمات تعجز توصف إحساسي ناحيتك، لكن قلبي مش ساكت، قلبي دايمًا بيكلمني عنك، بيقولي إنك الأمان، وإنك السعادة، وإنك الاختيار الصح اللي من أول مرة ما ندمتش عليه ولا ثانية واحدة. <br><br>
+        من يوم ما عرفتك وأنا حاسس إن في نور دخل حياتي، نور خلاني أبص للدنيا بشكل أحلى، خلاني أضحك من قلبي، خلاني أحب الحياة، خلاني أتمنى بكرة ييجي بسرعة عشان أعيش فيه معاك، خلاني أصدق إن الحب مش مجرد كلام، الحب إحساس حقيقي، وراحة، وطمأنينة، وسند. <br><br>
+        بحبك يا روحي حب مش شبه أي حب، حب هادي وفي نفس الوقت قوي، حب مليان شوق ولهفة واطمئنان، بحبك وأنا مطمّن، بحبك وأنا سعيد، بحبك وأنا حاسس إن قلبي في المكان الصح. أنتِ مش بس حبيبتي، إنتِ صاحبتي، وأقرب حد لقلبي، والسر اللي بحكيله كل حاجة، والضحكة اللي بترجع لي روحي لما أتعب. <br><br>
+        أحبك لأنك جميلة من جواك قبل ما تكوني جميلة في شكلك، أحب قلبك الطيب اللي ما يعرفش غير الخير، أحب طريقتك في الكلام، في الضحك، في الزعل، حتى في سكوتك أحبك، أحب تفاصيلك الصغيرة اللي يمكن محدش ياخد باله منها غيري، أحب نظرتك، أحب صوتك، أحب إحساس الأمان اللي بحسه وأنا بتكلم معاك. <br><br>
+        يا عمري، وجودك في حياتي فرق كل حاجة، بقيت أستنى اليوم عشان أكلمك، وأفرح بأي رسالة منك، وأبتسم من غير ما أحس لما اسمك ييجي في بالي، بقيت أحلم بالمستقبل وأنا شايفك فيه، بقيت أتمنى كل حاجة حلوة وأول حد ييجي في بالي تكوني إنتِ، لأن السعادة من غيرك ناقصة، والفرحة من غيرك مش كاملة. <br><br>
+        أنتِ النور الذي أضاء أيامي، والسكينة التي هدأت قلبي، والأمل الذي جعلني أصدق أن الحب ما زال موجودًا، أحبك حبًا صادقًا لا يعرف التمثيل ولا المصلحة، حبًا نقيًا يخرج من القلب ويعود إليه، حبًا أفتخر به أمام الدنيا كلها. <br><br>
+        يا حبيبت
+        
